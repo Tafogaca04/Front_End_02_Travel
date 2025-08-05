@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap&#39;');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    /*tirar tópicos de lista*/
+    font-family: 'Raleway', sans-serif;
+    text-decoration: none;
+}
+
+body {
+    background-color: #2C314F;
+}
+
+/*menu de navegação*/
+
+.logo {
+    padding: 10px;
+    /*espaçamento*/
+    display: flex;
+    /*deixa um do lado do outro*/
+    align-items: flex-end;
+    /*posiciona na vertical*/
+    gap: 10px;
+    /*espaçamento entre os intens*/
+}
+
+.logo img {
+    width: 50px;
+    /* tamanho  da largura*/
+}
+
+.logo h1 {
+    color: white;
+    font-weight: 800;
+    font-size: 1.4rem;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    /*colocar as letras no canto*/
+    padding-inline: 30px;
+    /* espaçamento das extremidades direita e esquerda*/
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 700;
+    color: white;
+    gap: 20px;
+}
+
+/*DIV DOS BOTÕES*/
+.Login span {
+
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+    font-size: 1.2rem;
+    padding: 10px;
+    border-radius: 5px;
+    color: #2C314F;
+    background-color: #F8B17B;
+}
+
+.Login li {
+    color: #F8B17B;
+    font-weight: 700;
+    font-size: 1.3rem;
+}
+
+/*SECTION*/
+
+section {
+    display: flex;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 50dvh;
+    /* tamanho em view port(tamanho da tela)/altura*/
+    justify-content: space-between;
+    color: white;
+    font-weight: 700;
+    margin-top: 80px;
+    gap: 20px;
+}
+
+.container h2{
+    font-size: 6rem;
+    color: #F8B17B;
+    flex: 1;/*divide por igual*/
+    padding: 35px;
+    font-weight: 700;
+    
+}
+.container h3{
+     margin-left: 30px;
+
+}
+.container b{
+    background-color: white;
+    color: #2C314F;
+    
+}
+.parte2{
+ margin-left: 30px;
+ gap: 20px;
+ justify-content: center;
+ align-items: center;
+}
+.btn{
+    display: flex;
+     margin-left: 30px;
+    gap:30px;
+    color: black;
+
+}
+.btn1,.btn2{
+    display: flex;
+    align-items: center;
+    background-color: white;
+    width: 250px;
+    justify-content: space-between;
+    padding: 10px;
+    border-radius: 25px;
+}
+.btn b{
+    color: black;
+}
